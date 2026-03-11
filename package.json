@@ -18,8 +18,7 @@
     "morning-briefing",
     "emotional-intelligence",
     "mood",
-    "idle-detection",
-    "agi"
+    "idle-detection"
   ],
   "author": "FutureSpeak.AI <hello@futurespeak.ai> (https://futurespeak.ai)",
   "license": "MIT",

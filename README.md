@@ -14,7 +14,7 @@ The result is an agent that *initiates*: a morning briefing when you sit down, a
 
 ## Origin
 
-Extracted from [Agent Friday](https://github.com/FutureSpeakAI) — an AGI OS by **FutureSpeak.AI**. The predictive intelligence system is one of several novel subsystems that power Agent Friday's proactive personality. This library packages the core prediction engine as a standalone, framework-agnostic module that any AI agent can use.
+Extracted from [Agent Friday](https://github.com/FutureSpeakAI/Agent-Friday) — the world's most trustworthy AI assistant, by **FutureSpeak.AI**. The predictive intelligence system is one of several novel subsystems that power Agent Friday's proactive personality. This library packages the core prediction engine as a standalone, framework-agnostic module that any AI agent can use.
 
 ---
 
@@ -166,4 +166,4 @@ Morning briefings weave in the top pattern. Idle reflections draw from recurring
 
 MIT — see [LICENSE](./LICENSE).
 
-Built by [FutureSpeak.AI](https://futurespeak.ai) as part of [Agent Friday](https://github.com/FutureSpeakAI), the world's first AGI OS.
+Built by [FutureSpeak.AI](https://futurespeak.ai) as part of [Agent Friday](https://github.com/FutureSpeakAI/Agent-Friday), the world's most trustworthy AI assistant.
