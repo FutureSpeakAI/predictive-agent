@@ -1,3 +1,5 @@
+> **This project now lives on in [Agent-Friday](https://github.com/FutureSpeakAI/Agent-Friday), archived 2026-10-11.**
+
 # predictive-agent
 
 > Proactive suggestion engine for AI agents — context-aware morning briefings, emotional check-ins, and idle reflections.
